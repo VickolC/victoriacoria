@@ -3,18 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Vickol (Victoria Coria) — redacción, corrección y herramientas digitales. Apps, juegos y narrativa.">
 <style>
   :root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
   body{margin:0;font:14px system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
   img{max-width:100%}
   [hidden]{display:none!important}
 </style>
-<title>Estudio Vickol</title>
+<title>Vickol Lab | Herramientas interactivas y capacitación</title>
+<meta name="description" content="Vickol Lab: herramientas interactivas para ventas y capacitación (cotizadores, simuladores, onboarding) y redacción y corrección en castellano. Escribime.">
+<link rel="canonical" href="https://vickolc.github.io/victoriacoria/">
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vickol Lab">
+<meta property="og:title" content="Vickol Lab | Herramientas interactivas, capacitación y contenidos">
+<meta property="og:description" content="Herramientas interactivas para ventas y capacitación —cotizadores, simuladores, evaluaciones, onboarding— más redacción y corrección en castellano.">
+<meta property="og:url" content="https://vickolc.github.io/victoriacoria/">
+<meta property="og:image" content="https://vickolc.github.io/victoriacoria/assets/og-vickol-lab.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vickol Lab | Herramientas interactivas, capacitación y contenidos">
+<meta name="twitter:description" content="Herramientas interactivas para ventas y capacitación, más redacción y corrección en castellano.">
+<meta name="twitter:image" content="https://vickolc.github.io/victoriacoria/assets/og-vickol-lab.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Figtree:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Vickol Lab",
+  "description": "Herramientas interactivas para ventas y capacitación, redacción y corrección de contenidos en castellano.",
+  "url": "https://vickolc.github.io/victoriacoria/",
+  "image": "https://vickolc.github.io/victoriacoria/assets/og-vickol-lab.png",
+  "email": "victoria.coria@live.com",
+  "areaServed": "AR",
+  "availableLanguage": "es",
+  "founder": { "@type": "Person", "name": "Victoria Coria" },
+  "sameAs": [
+    "https://www.linkedin.com/in/victoria-coria",
+    "https://www.workana.com/freelancer/464c9b0c67ee035b4404861da5d20113"
+  ]
+}
+</script>
 <style>
   /* Estudio Vickol — oscuro cinematográfico, 3D + tinta. Serif=voz literaria, script=tinta, sans=cuerpo. Single-theme (dark) intencional */
   :root{
@@ -28,6 +60,7 @@
     color-scheme: dark;
   }
   *{box-sizing:border-box}
+  [hidden]{display:none!important}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.7;font-weight:300;
     -webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -72,6 +105,10 @@
   .inknav a:hover{color:var(--muted)}
   .inknav a.on{color:var(--fg);transform:scale(1.12)}
   @media (max-width:860px){.inknav{display:none}}
+  /* el menú de tinta (fijo a la derecha) no debe tapar el contenido en escritorio */
+  @media (min-width:861px) and (max-width:1340px){
+    #casos .wrap,#juegos .wrap,#piezas .wrap,#contacto .wrap{padding-right:120px}
+  }
 
   /* ---------- HERO ---------- */
   .hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;
@@ -82,7 +119,7 @@
     radial-gradient(40% 50% at 82% 80%,color-mix(in srgb,var(--accent-2) 8%,transparent),transparent 70%)}
   .hero .wrap{position:relative;z-index:2}
   .eyebrow{font-family:var(--script);font-size:24px;color:var(--accent-2)}
-  .hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(44px,8.5vw,104px);line-height:.98;letter-spacing:-.02em;margin:.6rem 0 0;text-wrap:balance}
+  .hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(34px,6vw,66px);line-height:1.04;letter-spacing:-.02em;margin:.6rem 0 0;text-wrap:balance;max-width:16ch}
   .hero h1 em{font-style:italic;color:var(--accent)}
   .hero .sub{max-width:52ch;margin:1.8rem 0 0;font-size:clamp(15px,2vw,18px);color:var(--muted);font-weight:300}
   .hero .ctas{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap;margin-top:2.4rem}
@@ -125,6 +162,12 @@
   .manifiesto p{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(24px,4.4vw,46px);
     line-height:1.3;max-width:20ch;margin:0 auto;letter-spacing:-.01em}
   .manifiesto .em{color:var(--accent);font-style:normal}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .servicios{max-width:760px;margin:3.2rem auto 0;text-align:left}
+  .manifiesto .servicios h2{font-family:var(--serif);font-weight:400;font-style:normal;font-size:clamp(22px,4vw,30px);letter-spacing:-.01em;margin:0 0 1.1rem;color:var(--fg)}
+  .manifiesto .servicios p{font-family:var(--body);font-style:normal;font-size:16px;line-height:1.75;color:#C8CCDC;font-weight:300;margin:0 0 1rem;max-width:none}
+  .manifiesto .servicios p:last-child{margin-bottom:0}
+  .servicios strong{color:var(--fg);font-weight:500}
 
   /* case studies */
   .cases{display:flex;flex-direction:column;gap:2rem;margin-top:3rem}
@@ -157,7 +200,7 @@
   .gbanner img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
   .gcard:hover .gbanner img{transform:scale(1.04)}
   .gmeta{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 1.25rem}
-  .gmeta h4{margin:0;font-family:var(--serif);font-weight:400;font-size:19px}
+  .gmeta h3{margin:0;font-family:var(--serif);font-weight:400;font-size:19px}
   .gmeta .gk{font-size:12.5px;color:var(--muted);font-weight:300}
   .play{flex:none;display:inline-flex;align-items:center;gap:.5em;background:var(--panel-2);border:1px solid var(--line);
     color:var(--fg);font-weight:500;font-size:12.5px;padding:.55em 1em;border-radius:999px;transition:border-color .25s ease;white-space:nowrap}
@@ -257,9 +300,9 @@
 <header class="hero" id="top">
   <canvas id="bg" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="eyebrow">✦ estudio creativo</div>
-    <h1>Creo <em>experiencias</em><br>entre la palabra<br>y el código.</h1>
-    <p class="sub">Redactora y correctora en castellano. Diseño apps, juegos y herramientas interactivas que equilibran creatividad y conversión.</p>
+    <div class="eyebrow">✦ Vickol Lab</div>
+    <h1>Herramientas interactivas de <em>ventas</em>, capacitación y contenidos</h1>
+    <p class="sub">Creo experiencias entre la palabra y el código: cotizadores, simuladores, evaluaciones y onboarding a medida, más redacción y corrección en castellano.</p>
     <div class="ctas">
       <a class="btn btn-fill" href="#casos">Ver proyectos <span class="arrow">→</span></a>
       <a class="link" href="tarifario.html#cotizador" target="_blank" rel="noopener">Pedir un presupuesto <span class="arrow">→</span></a>
@@ -269,9 +312,15 @@
 </header>
 
 <main>
-  <section class="manifiesto">
+  <section class="manifiesto" id="servicios">
     <div class="wrap reveal">
       <p>Diseño cosas que se <span class="em">sienten</span>: se leen, se usan, se recuerdan.</p>
+      <div class="servicios">
+        <h2>Servicios &amp; cómo trabajo</h2>
+        <p>En <strong>Vickol Lab</strong> diseño y programo <strong>herramientas interactivas a medida</strong> para equipos de ventas y capacitación: <strong>cotizadores y calculadoras comerciales</strong> que vuelven tangible un precio o un ahorro, <strong>simuladores de objeciones</strong> para practicar la mejor respuesta, <strong>evaluaciones con certificado</strong> que miden y motivan, y <strong>onboardings digitales</strong> que ponen a un nuevo integrante a producir sin depender de nadie. Cada herramienta se entrega lista para usar, adaptada a tu marca y pensada para un objetivo concreto: vender más, capacitar mejor o acortar tiempos.</p>
+        <p>También <strong>escribo y corrijo contenidos en castellano</strong>: copywriting comercial y textos web que convierten, artículos y newsletters, y <strong>corrección de estilo y ortotipográfica</strong> para que todo lo que publiques suene claro y profesional. Combinar palabra y código me deja entregar una pieza completa, no un pedazo.</p>
+        <p>Trabajo con <strong>pymes, áreas comerciales y equipos de formación</strong> que necesitan comunicar mejor y convertir más. Todo es <strong>100% remoto y por entrega</strong>: entiendo tu objetivo, propongo la solución y la construyo de principio a fin, con una sola interlocutora para pensar, escribir y programar.</p>
+      </div>
     </div>
   </section>
 
@@ -344,23 +393,23 @@
         <p class="lead">Mis juegos publicados en Google Play. Tocá cualquiera para descargarlo.</p></div>
       <div class="grid">
         <a class="gcard reveal" href="https://play.google.com/store/apps/details?id=com.vickol.gemelos&pcampaignid=web_share">
-          <div class="gbanner"><img src="assets/gemelos.png" alt="Gemelos — Sudoku + Nonograma" loading="lazy"></div>
-          <div class="gmeta"><div><h4>Gemelos</h4><div class="gk">Sudoku + Nonograma · pura lógica</div></div>
+          <div class="gbanner"><img src="assets/gemelos.webp" alt="Gemelos — Sudoku + Nonograma" loading="lazy"></div>
+          <div class="gmeta"><div><h3>Gemelos</h3><div class="gk">Sudoku + Nonograma · pura lógica</div></div>
             <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.5v19l16-9.5z"/></svg> Google Play</span></div>
         </a>
         <a class="gcard reveal d1" href="https://play.google.com/store/apps/details?id=com.vickol.vocablo&pcampaignid=web_share">
-          <div class="gbanner"><img src="assets/vocablo.png" alt="Vocablo — tres juegos de palabras" loading="lazy"></div>
-          <div class="gmeta"><div><h4>Vocablo</h4><div class="gk">Tres juegos de palabras · +25.000 palabras</div></div>
+          <div class="gbanner"><img src="assets/vocablo.webp" alt="Vocablo — tres juegos de palabras" loading="lazy"></div>
+          <div class="gmeta"><div><h3>Vocablo</h3><div class="gk">Tres juegos de palabras · +25.000 palabras</div></div>
             <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.5v19l16-9.5z"/></svg> Google Play</span></div>
         </a>
         <a class="gcard reveal d2" href="https://play.google.com/store/apps/details?id=com.victoriacoria.tarotegipciopro&pcampaignid=web_share">
-          <div class="gbanner"><img src="assets/tarot.png" alt="Tarot Egipcio Pro — 78 arcanos" loading="lazy"></div>
-          <div class="gmeta"><div><h4>Tarot Egipcio Pro</h4><div class="gk">78 arcanos · lecturas personalizadas</div></div>
+          <div class="gbanner"><img src="assets/tarot.webp" alt="Tarot Egipcio Pro — 78 arcanos" loading="lazy"></div>
+          <div class="gmeta"><div><h3>Tarot Egipcio Pro</h3><div class="gk">78 arcanos · lecturas personalizadas</div></div>
             <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.5v19l16-9.5z"/></svg> Google Play</span></div>
         </a>
         <a class="gcard reveal d3" href="https://play.google.com/store/apps/details?id=com.vickolplay.flachazo&pcampaignid=web_share">
-          <div class="gbanner"><img src="assets/flechazo.png" alt="Flechazo — sacá todas las flechas" loading="lazy"></div>
-          <div class="gmeta"><div><h4>Flechazo</h4><div class="gk">Sacá todas las flechas sin que choquen</div></div>
+          <div class="gbanner"><img src="assets/flechazo.webp" alt="Flechazo — sacá todas las flechas" loading="lazy"></div>
+          <div class="gmeta"><div><h3>Flechazo</h3><div class="gk">Sacá todas las flechas sin que choquen</div></div>
             <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.5v19l16-9.5z"/></svg> Google Play</span></div>
         </a>
       </div>
@@ -373,38 +422,44 @@
         <p class="lead">Seis obras, de la narrativa infantil al suspenso. Pasá el mouse por una tapa: se da vuelta y muestra un adelanto. Hacé clic para leer el fragmento completo, sin salir de la página.</p></div>
       <div class="books">
         <button class="book reveal" type="button" data-id="cov-1">
+          <h3 class="sr-only">La señora del baño — Vickol Coria</h3>
           <div class="book-inner">
-            <div class="face front"><img src="assets/cov-senora.jpg" alt="Tapa de La señora del baño, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
+            <div class="face front"><img src="assets/cov-senora.webp" alt="Tapa de La señora del baño, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
             <div class="face back"><div class="genre">suspenso</div><blockquote>«Porque ella seguía ahí. Nunca se fue.»</blockquote><div class="ej">leer más →</div></div>
           </div>
         </button>
         <button class="book reveal d1" type="button" data-id="cov-2">
+          <h3 class="sr-only">Macho — Vickol Coria</h3>
           <div class="book-inner">
-            <div class="face front"><img src="assets/cov-macho.jpg" alt="Tapa de Macho, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
+            <div class="face front"><img src="assets/cov-macho.webp" alt="Tapa de Macho, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
             <div class="face back"><div class="genre">relato</div><blockquote>«Que nada se escape», se repetía, sin darse cuenta de que movía los labios.</blockquote><div class="ej">leer más →</div></div>
           </div>
         </button>
         <button class="book reveal d2" type="button" data-id="cov-3">
+          <h3 class="sr-only">Martina y el misterio de la ventana de abajo — Vickol Coria</h3>
           <div class="book-inner">
-            <div class="face front"><img src="assets/cov-martina-ventana.jpg" alt="Tapa de Martina y el misterio de la ventana de abajo, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
+            <div class="face front"><img src="assets/cov-martina-ventana.webp" alt="Tapa de Martina y el misterio de la ventana de abajo, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
             <div class="face back"><div class="genre">infantil</div><blockquote>«En el mundo de Martina todo brillaba.»</blockquote><div class="ej">leer más →</div></div>
           </div>
         </button>
         <button class="book reveal" type="button" data-id="cov-4">
+          <h3 class="sr-only">Martina y el misterio de la puerta entre los grados — Vickol Coria</h3>
           <div class="book-inner">
-            <div class="face front"><img src="assets/cov-martina-puerta.jpg" alt="Tapa de Martina y el misterio de la puerta entre los grados, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
+            <div class="face front"><img src="assets/cov-martina-puerta.webp" alt="Tapa de Martina y el misterio de la puerta entre los grados, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
             <div class="face back"><div class="genre">infantil</div><blockquote>«Te espero del otro lado de la puerta.»</blockquote><div class="ej">leer más →</div></div>
           </div>
         </button>
         <button class="book reveal d1" type="button" data-id="cov-5">
+          <h3 class="sr-only">La baldosa roja — Vickol Coria</h3>
           <div class="book-inner">
-            <div class="face front"><img src="assets/cov-baldosa.jpg" alt="Tapa de La baldosa roja, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
+            <div class="face front"><img src="assets/cov-baldosa.webp" alt="Tapa de La baldosa roja, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
             <div class="face back"><div class="genre">relato</div><blockquote>«Estaba parada, sola, roja, imposible, esperándome.»</blockquote><div class="ej">leer más →</div></div>
           </div>
         </button>
         <button class="book reveal d2" type="button" data-id="cov-6">
+          <h3 class="sr-only">La misma frecuencia — Vickol Coria</h3>
           <div class="book-inner">
-            <div class="face front"><img src="assets/cov-frecuencia.jpg" alt="Tapa de La misma frecuencia, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
+            <div class="face front"><img src="assets/cov-frecuencia.webp" alt="Tapa de La misma frecuencia, de Vickol Coria" loading="lazy"><span class="hint">↻</span></div>
             <div class="face back"><div class="genre">relato</div><blockquote>«La noche caía sobre la Plaza de Mayo como cae la ceniza sobre algo que ya se quemó.»</blockquote><div class="ej">leer más →</div></div>
           </div>
         </button>
@@ -446,7 +501,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="fb">Vickol.</div>
+    <div class="fb">Vickol Lab</div>
     <div>Redacción · Corrección · Herramientas digitales · Narrativa</div>
   </div>
 </footer>
@@ -500,16 +555,16 @@
 
   /* ---- books: hover gira; click abre el lector con el fragmento completo ---- */
   var BOOKS = {
-    "cov-1": { img:"assets/cov-senora.jpg", genre:"suspenso", title:"La señora del baño", frag:[
+    "cov-1": { img:"assets/cov-senora.webp", genre:"suspenso", title:"La señora del baño", frag:[
       "Porque ella seguía ahí. Nunca se fue. Eso ya lo dije y lo voy a repetir todas las veces que haga falta, porque es la médula de todo: la tregua no era una ausencia. Era una mirada que yo había aprendido a bancarme, nada más. Un arreglo de convivencia, de esos que se firman sin firmar. La Señora seguía en el fondo, en su cuadrado de oscuridad, y de a poco, con esa parte de mí que nunca se apaga del todo, fui notando que su quietud no era paz. Era espera. Y era, cada vez más, estudio. Me estudiaba. Con una paciencia y una minucia de entomóloga que, cuando por fin la entendí, me volvió a sacar el sueño.",
       "Lo notaba en detalles chiquitos que fui juntando sin querer, como quien junta monedas en un frasco. Al pasar frente al baño con el mate, sentía que me seguía con la cabeza, y no como se mira a un extraño de paso, sino como se sigue con la mirada a alguien conocido del que una espera algo: un gesto, una palabra, una confirmación. Cuando Jazmín y yo nos abrazábamos en el pasillo, o nos dábamos un beso camino a la pieza, sentía la mirada ponerse densa, incómoda, con una textura nueva que me costaba nombrar y que se parecía —lo pensé una vez y me dio culpa pensarlo— a la incomodidad de una tía vieja a la que algo no le cierra pero que no se anima, todavía, a decirlo en la mesa. Y en el baño, sobre todo, frente al espejo, era donde más fuerte la sentía. Parada atrás de mí, en un reflejo que el espejo no reflejaba, buscándome algo en la cara. Comparándome con alguien. Midiéndome contra un recuerdo que yo no compartía."
     ]},
-    "cov-2": { img:"assets/cov-macho.jpg", genre:"relato", title:"Macho", frag:[
+    "cov-2": { img:"assets/cov-macho.webp", genre:"relato", title:"Macho", frag:[
       "«Que nada se escape», se repetía, sin darse cuenta de que movía los labios. «Aguantá. Falta poco. Aguantá vos y aguanto yo.»",
       "No habría sabido decir a quién le hablaba. A la traba del baúl, capaz. A lo que llevaba adentro, que no se atrevía ni a nombrar, ni siquiera ahí, solo, en la cabina caliente de un auto en el medio de la nada, porque nombrarlo lo hacía real y Roberto ya tenía suficiente realidad encima para lo que le quedaba de tarde. Prefería el pronombre. Prefería «eso». Eso que no podía dejar que se escapara. Eso que había cambiado todo. Eso por lo que se había pintado la cara temblando frente a un espejo, hacía cuántas horas ya, en otra vida, y después había llorado hasta correrse el maquillaje que con tanto cuidado se había puesto.",
       "El estómago le rugió y le dio una arcada al mismo tiempo, esa mezcla fea de hambre y de angustia que no sabe uno si se cura comiendo o vomitando. Tenía la boca seca, pastosa. Necesitaba parar. No quería, pero necesitaba, que son dos cosas que en la vida casi nunca coinciden y que a los setenta ya coinciden todavía menos."
     ]},
-    "cov-3": { img:"assets/cov-martina-ventana.jpg", genre:"infantil", title:"Martina y el misterio de la ventana de abajo", frag:[
+    "cov-3": { img:"assets/cov-martina-ventana.webp", genre:"infantil", title:"Martina y el misterio de la ventana de abajo", frag:[
       "En el mundo de Martina todo brillaba. Brillaba la pantalla del celular de mamá cuando sonaba a la mañana, brillaba el smart tv del living con dibujos que ella ya no miraba, brillaba la tablet de su hermano Benja, que jugaba al Roblox hasta que se le acababa la batería. Había wifi, había mensajes de voz de tres minutos, había grupos de familia con doscientos stickers de buen día. Había de todo lo que se enchufa y se apaga.",
       "Pero Martina tenía diez años y una cosa que no se enchufaba: una libreta de tapa dura, con una banda elástica que hacía «plop» cuando la soltabas. En la primera página, con letra grande y prolija, decía: MARTINA — DETECTIVE. Y abajo, más chiquito: «No se toca. En serio. Benja, es en serio».",
       "Porque Martina era la detective del colegio. La única, la oficial, la que resolvía los casos de verdad.",
@@ -517,7 +572,7 @@
       "—¿Qué desapareció? ¿Cuándo desapareció? ¿Y quién estaba cerca cuando desapareció?",
       "Con esas tres preguntas, Martina había resuelto casos famosos. El caso de la birome que escribía con purpurina y volvió a aparecer en la mochila de Delfi. El caso del buzo azul que no era de Tomás, aunque Tomás juraba y perjuraba que sí, hasta que Martina encontró la etiqueta con el nombre de otra persona. Casos chiquitos, sí. Pero para el que perdió algo, ningún caso es chiquito."
     ]},
-    "cov-4": { img:"assets/cov-martina-puerta.jpg", genre:"infantil", title:"Martina y el misterio de la puerta entre los grados", frag:[
+    "cov-4": { img:"assets/cov-martina-puerta.webp", genre:"infantil", title:"Martina y el misterio de la puerta entre los grados", frag:[
       { sub:"Del cuaderno de Martina" },
       { sub:"(primera hoja, escrita con la lapicera que siempre pierdo)" },
       "Hola. Si estás leyendo esto, es porque encontraste mi cuaderno, así que ya sos medio detective. Te cuento rápido: yo soy Martina y mi socio es Teo. Nos conocimos resolviendo el misterio de la ventana de abajo —ese fue nuestro primer caso, por si no lo leíste— y desde entonces no paramos más. Él se fija en los detalles chiquitos que nadie ve; yo hago las preguntas que a nadie se le ocurren. Juntos somos imparables. Casi.",
@@ -526,7 +581,7 @@
       "Te espero del otro lado de la puerta.",
       "— Martina"
     ]},
-    "cov-5": { img:"assets/cov-baldosa.jpg", genre:"relato", title:"La baldosa roja", frag:[
+    "cov-5": { img:"assets/cov-baldosa.webp", genre:"relato", title:"La baldosa roja", frag:[
       "Es mi único desvío. Mi única locura permitida. Treinta segundos de creerme el piantao de la canción antes de volver a ser el que abre la librería.",
       "Ese día iba en el verso. Iba en «la luna rodando». Tenía la cabeza para arriba, buscando entre las nubes esa luna que no existe, cuando el pie derecho enganchó algo y el mundo se me dio vuelta.",
       "No fue un tropezón cualquiera. Fue seco, brutal, como si alguien me hubiera arrancado el piso de un tirón. Manoteé el aire, no agarré nada, y caí. La rodilla primero, después la palma de la mano, después el hombro contra la baldosa fría. El celular salió disparado y la «Balada» se siguió escuchando desde el piso, lejana, ridícula, cantándole a la luna mientras yo estaba tirado como un trapo en la vereda de Arenales.",
@@ -534,7 +589,7 @@
       "Me di vuelta para ver con qué carajo me había tropezado. Y ahí estaba.",
       "Una baldosa. Roja. De esas tradicionales, de vereda porteña, de las que hay millones y nadie mira. Pero esta no estaba en el piso. Esta estaba parada. Perfectamente vertical, apoyada sobre una sola arista, en un equilibrio que no tenía ningún sentido, como si el aire la sostuviera, como si la física del mundo se hubiera olvidado de ella. No estaba rota. No estaba levantada por una raíz. Estaba parada, sola, roja, imposible, esperándome."
     ]},
-    "cov-6": { img:"assets/cov-frecuencia.jpg", genre:"relato", title:"La misma frecuencia", frag:[
+    "cov-6": { img:"assets/cov-frecuencia.webp", genre:"relato", title:"La misma frecuencia", frag:[
       "La noche caía sobre la Plaza de Mayo como cae la ceniza sobre algo que ya se quemó: despacio, sin urgencia, tapándolo todo con una capa gris que borraba los contornos. Eran más de las once. El asfalto todavía guardaba el calor podrido del día, esa humedad porteña que se te mete en la ropa y no te suelta, y el aire olía a caño de escape, a paloma, a piedra vieja mojada por una lluvia que había pasado hacía rato y no había limpiado nada.",
       "Jorge cruzó la plaza sin apurarse. Tenía el paso lento de los hombres a los que ya no los espera nadie: ni cansancio ni ganas, apenas el hábito de las piernas que saben adónde van aunque la cabeza esté en otro lado. Llevaba una campera de gabardina gastada en los codos, un pantalón que le quedaba grande —había perdido peso ese último año, todos se lo decían y él no contestaba— y en la mano derecha un bulto que apretaba como si fuera un pájaro que se le podía escapar.",
       "Se frenó frente a la Casa Rosada.",

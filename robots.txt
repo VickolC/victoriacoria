@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vickolc.github.io/victoriacoria/sitemap.xml

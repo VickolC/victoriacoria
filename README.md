@@ -1,14 +1,15 @@
-# Estudio Vickol — portfolio
+# Vickol Lab — sitio (portfolio + tarifario)
 
-Sitio estático autónomo. Para publicarlo en GitHub Pages:
+Sitio estatico. Subir TODO manteniendo la estructura a GitHub Pages:
+- index.html, tarifario.html
+- assets/ (webp + og-vickol-lab.png)
+- tools/ (6 demos)
+- robots.txt, sitemap.xml
 
-1. Creá un repositorio nuevo en GitHub (ej. `vickol-portfolio`).
-2. Subí **todo el contenido de esta carpeta** manteniendo la estructura:
-   - `index.html`
-   - `assets/`  (imágenes de juegos y tapas de libros)
-   - `tools/`   (demos de las herramientas)
-3. En el repo: **Settings → Pages → Source: Deploy from a branch**, rama `main`, carpeta `/root`. Guardá.
-4. En 1–2 minutos queda online en `https://TU-USUARIO.github.io/vickol-portfolio/`.
-
-No requiere build ni dependencias: las fuentes (Google Fonts) y la librería de
-partículas (Three.js) se cargan por CDN, el resto es todo local y relativo.
+## Importante
+1) Formulario del tarifario: la PRIMERA vez que alguien envie desde el sitio publicado,
+   llega un mail de ACTIVACION de FormSubmit a victoria.coria@live.com -> clic una vez y listo.
+2) SEO: la metadata usa como URL https://vickolc.github.io/victoriacoria/.
+   Cuando tengas dominio propio, cambiar canonical/og:url/sitemap/robots a ese dominio
+   y agregar un archivo CNAME con el dominio en la raiz.
+3) Google Search Console: verificar el sitio y enviar sitemap.xml.
